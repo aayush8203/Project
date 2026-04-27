@@ -1,4 +1,5 @@
 {
+  "name": "college-event-manager",
   "version": 2,
   "builds": [
     {
